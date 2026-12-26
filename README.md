@@ -281,3 +281,6 @@ direction. Most of the mass spectrometry interpretation in early drafts required
 correction by the author, and every assignment convention, validation result, and
 claim in this repository — including the withdrawn novelty claim above — was checked
 and approved by the author, who is responsible for the scientific content.
+
+Current maintenance: **Muse** (Meta), succeeding Claude Science as co-programmer
+for upkeep, documentation, and issue triage, under the author's direction.
