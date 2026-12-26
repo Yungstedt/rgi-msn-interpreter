@@ -268,3 +268,16 @@ Please cite the method paper,
 [doi:10.1021/jasms.5c00440](https://doi.org/10.1021/jasms.5c00440). A technical note
 describing this implementation is in preparation; until it appears, cite this repository by
 URL and commit.
+
+## Credit
+
+Developed by **Xu Yang** (Complex Carbohydrate Research Center, University of Georgia)
+together with **Claude Science** (Anthropic) as co-programmer.
+
+The division of labour was explicit: the author supplied the derivatization strategy,
+the mass spectrometry interpretation, and the validation criteria; Claude Science
+contributed implementation, refactoring, and documentation drafting under the author's
+direction. Most of the mass spectrometry interpretation in early drafts required
+correction by the author, and every assignment convention, validation result, and
+claim in this repository — including the withdrawn novelty claim above — was checked
+and approved by the author, who is responsible for the scientific content.
